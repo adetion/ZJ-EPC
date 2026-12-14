@@ -134,7 +134,6 @@ index.html
 
 移动端截图：`uni-app/screenshots/`（21 张）；开发/构建说明见 `uni-app/README.md`。
 
-> 2026-11-19 域名迁移：旧域名 `demo.zj.wop.cc`、`demo.jsc.zj.wop.cc`、`demo.xm.zj.wop.cc` 已停用（410），仅使用上表新域名。
 
 ## 七、效果预览
 
