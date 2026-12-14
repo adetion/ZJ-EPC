@@ -1,0 +1,31 @@
+{
+  "pages": [
+    { "path": "pages/launch/index", "style": { "navigationStyle": "custom" } },
+    { "path": "pages/lead/home/index", "style": { "navigationStyle": "custom", "backgroundColor": "#071426" } },
+    { "path": "pages/lead/projects/index", "style": { "navigationStyle": "custom", "backgroundColor": "#071426" } },
+    { "path": "pages/lead/project/detail", "style": { "navigationStyle": "custom", "backgroundColor": "#071426" } },
+    { "path": "pages/lead/insight/index", "style": { "navigationStyle": "custom", "backgroundColor": "#071426" } },
+    { "path": "pages/lead/approvals/index", "style": { "navigationStyle": "custom", "backgroundColor": "#071426" } },
+    { "path": "pages/lead/approval/detail", "style": { "navigationStyle": "custom", "backgroundColor": "#071426" } },
+    { "path": "pages/lead/alerts/index", "style": { "navigationStyle": "custom", "backgroundColor": "#071426" } },
+    { "path": "pages/lead/me/index", "style": { "navigationStyle": "custom", "backgroundColor": "#071426" } },
+    { "path": "pages/pm/home/index", "style": { "navigationStyle": "custom", "backgroundColor": "#f3f6fb" } },
+    { "path": "pages/pm/projects/index", "style": { "navigationStyle": "custom", "backgroundColor": "#f3f6fb" } },
+    { "path": "pages/pm/project/detail", "style": { "navigationStyle": "custom", "backgroundColor": "#f3f6fb" } },
+    { "path": "pages/pm/tasks/index", "style": { "navigationStyle": "custom", "backgroundColor": "#f3f6fb" } },
+    { "path": "pages/pm/approvals/index", "style": { "navigationStyle": "custom", "backgroundColor": "#f3f6fb" } },
+    { "path": "pages/pm/approval/detail", "style": { "navigationStyle": "custom", "backgroundColor": "#f3f6fb" } },
+    { "path": "pages/pm/messages/index", "style": { "navigationStyle": "custom", "backgroundColor": "#f3f6fb" } },
+    { "path": "pages/pm/me/index", "style": { "navigationStyle": "custom", "backgroundColor": "#f3f6fb" } },
+    { "path": "pages/pm/project/gantt", "style": { "navigationStyle": "custom", "backgroundColor": "#f3f6fb" } }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "中建数智",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f3f6fb",
+    "backgroundColorTop": "#f3f6fb",
+    "backgroundColorBottom": "#f3f6fb"
+  }
+}

@@ -1,0 +1,50 @@
+/* ============================================================
+   中建数智平台 · 市场门户（portal-market.css · Biz 实时数据版）
+   ============================================================ */
+
+.market-page .card + .card { margin-top: 0; }
+.market-page .grid-2 > .card + .card { margin-top: 0; }
+.market-page .banner-desc { max-width: 660px; }
+.market-page .portal-banner.market .banner-art .art-chip { backdrop-filter: blur(3px); }
+
+/* 表格 */
+.market-page .data-table tbody tr { cursor: pointer; }
+.market-page .data-table tbody td { white-space: nowrap; }
+.market-page #marketLeadBox .data-table thead th,
+.market-page #marketLeadBox .data-table tbody td { padding-left: 10px; padding-right: 10px; }
+.market-page #marketLeadBox .data-table tbody tr:hover { background: #f7faff; }
+
+/* 流程列表 */
+.market-page .flow-list { padding: 3px 18px 10px; }
+.market-page .flow-row { padding: 11px 0; }
+.market-page .flow-row .flow-dot { background: var(--primary); opacity: .55; }
+.market-page .flow-row .flow-meta { width: 110px; text-align: left; }
+.market-page .flow-row .flow-date { width: 74px; text-align: right; }
+.market-page .flow-row:hover .flow-title { color: var(--primary); }
+
+/* 营销文案库 */
+.market-page .doc-list .list-item { cursor: pointer; }
+.market-page .doc-list .li-title { font-size: 12.8px; }
+
+/* 右栏个人信息卡（与销售门户一致的数据卡样式） */
+.market-page .portal-profile-hero { padding: 15px 18px; }
+.market-page .portal-stat-rows { display: grid; grid-template-columns: 1fr 1fr; }
+.market-page .psr { padding: 13px 14px 15px 20px; border-bottom: 1px solid var(--line); min-width: 0; }
+.market-page .psr:nth-child(odd) { border-right: 1px solid var(--line); }
+.market-page .psr:nth-last-child(-n+2) { border-bottom: none; }
+.market-page .psr-title { display: flex; align-items: center; gap: 5px; height: 17px; font-size: 11.5px; color: var(--text-2); white-space: nowrap; }
+.market-page .psr-title .icon { color: #5b96dd; flex: none; }
+.market-page .psr-val {
+  margin-top: 7px; font-family: var(--font-num); font-size: 21px; font-weight: 700;
+  color: var(--text-1); line-height: 1.2; letter-spacing: -.2px;
+}
+.market-page .psr-unit { margin-left: 3px; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.5px; font-weight: 500; color: var(--text-2); }
+.market-page .psr-label { margin-top: 4px; font-size: 11.5px; color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* 满意度星级（与客服门户共用视觉） */
+.market-page .svc-score { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-num); font-weight: 600; color: var(--text-1); }
+.market-page .svc-score .icon { color: var(--gold); }
+
+/* 图表 */
+.market-page .chart-legend { white-space: nowrap; }
+.market-page .chart.xs { height: 150px; }

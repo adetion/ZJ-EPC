@@ -1,0 +1,67 @@
+/* ============================================================
+   中建数智平台 · 行政资源中心 页面样式（复用 biz-purchase.css 的 .biz-* 基础样式）
+   ============================================================ */
+
+.biza-page .biz-stat:nth-child(1) { border-left-color: var(--primary); }
+.biza-page .biz-stat.cyan { border-left-color: var(--cyan); }
+.biza-page .biz-stat.gold { border-left-color: var(--gold); }
+.biza-page .biz-stat.purple { border-left-color: var(--purple); }
+.biza-page .biz-stat.green { border-left-color: var(--green); }
+.biza-page .biz-stat.teal { border-left-color: var(--teal); }
+
+/* ---------------- 会议室 ---------------- */
+.biza-page #bizaBody { padding: 14px 18px 18px; }
+.biza-room-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+.biza-room {
+  border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px;
+  background: linear-gradient(160deg, #fbfdff, #fff); transition: border-color .15s, box-shadow .15s;
+}
+.biza-room:hover { border-color: #bcd8f8; box-shadow: 0 4px 16px rgba(24, 74, 150, .08); }
+.biza-room.busy { background: linear-gradient(160deg, #fffaf3, #fff); }
+.biza-room-head { display: flex; align-items: center; gap: 8px; }
+.biza-room-name { font-size: 13px; font-weight: 600; color: var(--text-1); display: flex; align-items: center; gap: 6px; flex: 1; min-width: 0; }
+.biza-room-name .icon { color: var(--primary); }
+.biza-room-meta { font-size: 11.5px; color: var(--text-3); margin-top: 6px; }
+.biza-room-slots { min-height: 50px; margin-top: 8px; }
+.biza-slot { display: flex; align-items: center; gap: 8px; font-size: 11.5px; padding: 4px 6px; border-radius: 3px; background: #fdf3e6; margin-bottom: 4px; }
+.biza-slot-time { color: #b87513; font-family: var(--font-num); flex: none; }
+.biza-slot-title { color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.biza-slot.empty { background: #f2f8f4; color: #2a8a5f; padding: 6px 8px; }
+.biza-room-actions { margin-top: 10px; display: flex; justify-content: flex-end; }
+.biza-meeting-head { display: flex; align-items: center; gap: 10px; margin: 4px 0 8px; }
+.biza-meeting-head .spacer { flex: 1; }
+
+/* ---------------- 车辆 ---------------- */
+.biza-vehicle-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+.biza-vehicle { border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; background: linear-gradient(160deg, #fbfdff, #fff); }
+.biza-vehicle-head { display: flex; align-items: center; gap: 8px; }
+.biza-vehicle-plate { font-size: 14px; font-weight: 700; color: var(--text-1); display: flex; align-items: center; gap: 6px; flex: 1; font-family: var(--font-num); }
+.biza-vehicle-plate .icon { color: var(--primary); }
+.biza-vehicle-meta { font-size: 11.5px; color: var(--text-3); margin-top: 6px; }
+.biza-vehicle-trip { margin-top: 8px; min-height: 30px; }
+.biza-trip { display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--text-2); background: #f6f9fd; border-radius: 3px; padding: 5px 8px; }
+.biza-trip b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-1); font-weight: 500; }
+.biza-trip.empty { background: #f2f8f4; color: #2a8a5f; }
+.biza-vehicle-actions { display: flex; gap: 6px; margin-top: 10px; justify-content: flex-end; }
+
+/* ---------------- 资产 ---------------- */
+.biza-page .biz-toolbar[style*="border-top:none"] { border-top: none; }
+.biza-page #bizaBody .biz-toolbar { padding-left: 0; padding-right: 0; }
+
+/* 表单在行政弹窗中的适配 */
+.biza-page .form-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* ============================================================
+   第二轮 · 行政看板
+   ============================================================ */
+.biza-board .biz-stat:nth-child(1) { border-left-color: var(--primary); }
+.biza-board .biz-stat.cyan { border-left-color: var(--cyan); }
+.biza-board .biz-stat.gold { border-left-color: var(--gold); }
+.biza-board .biz-stat.purple { border-left-color: var(--purple); }
+.biza-board .biz-stat.teal { border-left-color: var(--teal); }
+.biza-board .biz-stat.green { border-left-color: var(--green); }
+.biza-board .bd2-room-grid, .biza-board .bd2-vehicle-grid { padding-left: 0; padding-right: 0; }
+.biza-board #bdaBody .biz-hint { margin-left: 0; margin-right: 0; }
+.biza-stock { font-size: 12px; font-family: var(--font-num); color: var(--text-1); }
+.biza-stock b { font-size: 14px; }
+.biza-stock.warn b { color: var(--red); }

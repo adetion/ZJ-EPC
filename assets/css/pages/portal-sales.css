@@ -1,0 +1,86 @@
+/* ============================================================
+   中建数智平台 · 销售门户（portal-sales.css · Biz 实时数据版）
+   ============================================================ */
+
+.sales-page .card + .card { margin-top: 0; }
+.sales-page .grid-2 > .card + .card { margin-top: 0; }
+.sales-page .banner-desc { max-width: 660px; }
+.sales-page .portal-banner.sales .banner-art .art-chip { backdrop-filter: blur(3px); }
+
+/* ---------------- 重点客户跟进 ---------------- */
+.sales-page .follow-body { padding: 15px 18px 14px; }
+.sales-page .follow-card { padding: 13px 16px 13px 18px; margin-bottom: 12px; }
+.sales-page .follow-card:last-child { margin-bottom: 0; }
+.sales-page .follow-card .fc-head { gap: 10px; }
+.sales-page .follow-card .fc-body { gap: 18px; margin-top: 10px; }
+.sales-page .fc-status { color: var(--text-3); }
+.sales-page .fc-status b { color: var(--text-1); font-weight: 600; }
+.sales-page .fc-addr { max-width: 430px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sales-page .fc-chip b { color: #2f629f; font-family: var(--font-num); font-weight: 700; margin-left: 2px; }
+.sales-page .fc-warn { margin-left: auto; font-weight: 600; }
+.sales-page .fc-warn b { font-family: var(--font-num); }
+
+/* ---------------- 流程待办 / 文档中心 ---------------- */
+.sales-page .flow-list { padding: 3px 18px 10px; }
+.sales-page .flow-row { padding: 11.5px 0; }
+.sales-page .flow-row .flow-dot { background: var(--primary); opacity: .55; }
+.sales-page .flow-row .flow-title { font-size: 12.8px; }
+.sales-page .flow-row .flow-meta { width: 128px; text-align: left; }
+.sales-page .flow-row .flow-date { width: 82px; text-align: right; }
+.sales-page .flow-row:hover .flow-title { color: var(--primary); }
+.sales-page .flow-list .empty-state { padding: 20px 0; }
+.sales-page .doc-ico {
+  width: 26px; height: 26px; margin-top: 1px; border-radius: 5px; flex: none;
+  background: #eef4fe; color: var(--primary); display: flex; align-items: center; justify-content: center;
+}
+.sales-page .doc-list .list-item { cursor: pointer; }
+.sales-page .doc-list .li-title { font-size: 12.8px; }
+
+/* ---------------- 合同列表 ---------------- */
+.sales-page .sr-filter { width: auto; height: 27px; padding: 0 8px; font-size: 12px; }
+.sales-page .data-table tbody td { white-space: nowrap; }
+.sales-page .data-table tbody td .ellipsis { max-width: 290px; }
+.sales-page .data-table tbody tr[data-contract-go] { cursor: pointer; }
+.sales-page #salesContractBox .data-table thead th,
+.sales-page #salesContractBox .data-table tbody td { padding-left: 10px; padding-right: 10px; }
+.sales-page #salesContractBox .data-table thead th:first-child,
+.sales-page #salesContractBox .data-table tbody td:first-child { padding-left: 18px; }
+.sales-page #salesContractBox .data-table thead th:last-child,
+.sales-page #salesContractBox .data-table tbody td:last-child { padding-right: 18px; }
+
+/* ---------------- 右侧个人信息卡 ---------------- */
+.sales-page .portal-profile-hero { padding: 15px 18px; }
+.sales-page .portal-stat-rows { display: grid; grid-template-columns: 1fr 1fr; }
+.sales-page .psr { padding: 13px 14px 15px 20px; border-bottom: 1px solid var(--line); min-width: 0; }
+.sales-page .psr:nth-child(odd) { border-right: 1px solid var(--line); }
+.sales-page .psr:nth-last-child(-n+2) { border-bottom: none; }
+.sales-page .psr-title { display: flex; align-items: center; gap: 5px; height: 17px; font-size: 11.5px; color: var(--text-2); white-space: nowrap; }
+.sales-page .psr-title .icon { color: #5b96dd; flex: none; }
+.sales-page .psr-val {
+  margin-top: 7px; font-family: var(--font-num); font-size: 21px; font-weight: 700;
+  color: var(--text-1); line-height: 1.2; letter-spacing: -.2px;
+}
+.sales-page .psr-unit { margin-left: 3px; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 11.5px; font-weight: 500; color: var(--text-2); }
+.sales-page .psr-label { margin-top: 4px; font-size: 11.5px; color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---------------- 排行榜 ---------------- */
+.sales-page .ranking { padding: 12px 18px 18px; }
+.sales-page .podium { align-items: flex-end; gap: 10px; padding: 4px 0 14px; }
+.sales-page .podium-item { cursor: pointer; }
+.sales-page .podium-avatar .avatar { width: 54px; height: 54px; font-size: 16px; }
+.sales-page .podium-base { min-height: 62px; padding: 10px 4px 12px; }
+.sales-page .podium-name { font-size: 12.5px; }
+.sales-page .podium-val { margin-top: 4px; font-size: 12.5px; }
+.sales-page .rank-head { display: flex; align-items: center; gap: 10px; padding: 0 0 6px; border-bottom: 1px solid var(--line); font-size: 11.5px; color: var(--text-3); }
+.sales-page .rank-head .rh-no { width: 34px; }
+.sales-page .rank-head .rh-name { flex: 1; }
+.sales-page .rank-head .rh-val { width: 64px; text-align: right; }
+.sales-page .rank-row { padding: 8px 0; border-bottom: 1px dashed #f0f3f7; cursor: pointer; }
+.sales-page .rank-row:last-child { border-bottom: none; }
+.sales-page .rank-row:hover { background: #f7faff; }
+.sales-page .rank-row .rank-no { width: 34px; }
+.sales-page .rank-row .rank-name { color: var(--text-1); }
+.sales-page .rank-row .rank-val { width: 64px; text-align: right; }
+
+/* ---------------- 图表 ---------------- */
+.sales-page .chart-legend { white-space: nowrap; }

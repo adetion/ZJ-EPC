@@ -1,0 +1,139 @@
+/* ============================================================
+   中建数智平台 · 行政门户 页面样式
+   ============================================================ */
+
+.admin-page .portal-stack > .card + .card,
+.admin-page .portal-stack > .adm-profile + .card { margin-top: 0; }
+
+/* ---------------- 行政审批表格 ---------------- */
+.admin-page .adm-approve-table thead th { background: #f5f7fa; }
+.admin-page .adm-approve-table tbody td { padding-top: 11px; padding-bottom: 11px; }
+.adm-link { color: var(--text-1); cursor: pointer; }
+.adm-link:hover { color: var(--primary); }
+.adm-approve-card #admApproveBody { min-height: 250px; }
+.adm-tip { font-size: 11.5px; color: var(--text-3); }
+
+/* ---------------- 流程待办 ---------------- */
+.adm-flow-list { padding: 4px 0 12px; min-height: 234px; }
+.adm-flow-row {
+  display: flex; align-items: center; gap: 16px; padding: 13px 18px;
+  border-bottom: 1px solid #f1f4f8; cursor: pointer; transition: background .12s;
+}
+.adm-flow-row:last-child { border-bottom: none; }
+.adm-flow-row:hover { background: #f7faff; }
+.adm-flow-title { flex: 1; min-width: 0; font-size: 12.8px; color: #33415c; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.adm-flow-row:hover .adm-flow-title { color: var(--primary); }
+.adm-flow-creator { width: 132px; flex: none; font-size: 12.5px; color: var(--text-2); white-space: nowrap; }
+.adm-flow-date { width: 88px; flex: none; text-align: right; font-size: 12.5px; color: var(--text-3); }
+.adm-flow-empty { min-height: 234px; display: flex; align-items: center; justify-content: center; }
+.adm-flow-empty .empty-state { padding: 0; }
+
+/* ---------------- 物资跟踪 ---------------- */
+.adm-unit { font-size: 11px; color: var(--text-4); }
+.adm-asset-dept { font-weight: 500; }
+.admin-page .adm-asset-table tbody td { padding-top: 12px; padding-bottom: 12px; }
+.admin-page .adm-asset-table .btn { height: 24px; padding: 0 10px; font-size: 11.5px; }
+
+/* ---------------- 右栏：个人信息 ---------------- */
+.adm-profile { border-radius: var(--radius); overflow: hidden; background: #fff; box-shadow: var(--shadow-card); }
+.adm-profile-hero {
+  position: relative; height: 92px; display: flex; align-items: center; gap: 14px;
+  padding: 0 20px; color: #fff; overflow: hidden;
+  background:
+    radial-gradient(120% 190% at 96% -20%, rgba(255, 255, 255, .38), transparent 62%),
+    linear-gradient(112deg, #2f7fe0 0%, #3f8cf2 52%, #6aa8ef 100%);
+}
+.adm-profile-hero::after {
+  content: ""; position: absolute; right: -30px; top: -46px;
+  width: 150px; height: 150px; border-radius: 50%; border: 16px solid rgba(255, 255, 255, .14);
+}
+.adm-profile-hero .avatar {
+  width: 50px; height: 50px; font-size: 16px;
+  border: 2px solid rgba(255, 255, 255, .7); box-shadow: 0 4px 12px rgba(6, 40, 90, .28);
+}
+.adm-profile-main { min-width: 0; position: relative; z-index: 1; }
+.adm-profile-name { font-size: 15.5px; font-weight: 700; letter-spacing: .5px; }
+.adm-profile-role { font-size: 12px; color: rgba(255, 255, 255, .82); margin-top: 5px; }
+.adm-profile-badge { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); color: rgba(255, 255, 255, .2); display: flex; }
+.adm-groups { padding: 0; }
+.adm-group {
+  display: flex; gap: 14px; padding: 16px 18px;
+  border-bottom: 1px solid var(--line); align-items: flex-start;
+}
+.adm-group:last-child { border-bottom: none; }
+.adm-group-icon {
+  width: 40px; height: 40px; border-radius: 8px; flex: none; margin-top: 2px;
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  background: linear-gradient(145deg, #3f8cf2, #1c4f9c);
+  box-shadow: 0 2px 6px rgba(24, 74, 150, .22);
+}
+.adm-group-main { flex: 1; min-width: 0; }
+.adm-group-label { font-size: 12.5px; color: #2f6fc4; font-weight: 500; }
+.adm-group-cols { display: flex; gap: 20px; margin-top: 8px; }
+.adm-group-col { flex: 1; min-width: 0; }
+.adm-group-val { font-size: 16px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); white-space: nowrap; }
+.adm-group-sub { font-size: 11.5px; color: var(--text-3); margin-top: 3px; }
+
+/* ---------------- 右栏：预警提醒 ---------------- */
+.adm-warn-hero {
+  display: flex; align-items: center; gap: 12px; padding: 16px 18px 14px;
+  border-bottom: 1px dashed #eef2f7; cursor: pointer;
+}
+.adm-warn-hero:hover { background: #fffafb; }
+.adm-warn-ico {
+  width: 40px; height: 40px; border-radius: 50%; flex: none;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--red); background: #fdecee;
+}
+.adm-warn-main { flex: 1; min-width: 0; }
+.adm-warn-name { font-size: 13px; font-weight: 600; color: var(--text-1); }
+.adm-warn-desc { font-size: 11.5px; color: var(--text-3); margin-top: 4px; }
+.adm-warn-total { font-size: 20px; font-weight: 700; color: var(--primary); font-family: var(--font-num); }
+.adm-warn-groups { padding: 0 18px 12px; }
+.adm-warn-group { padding-top: 10px; }
+.adm-warn-head {
+  display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--text-2);
+  font-weight: 500; padding: 5px 0; cursor: pointer;
+}
+.adm-warn-head:hover { color: var(--primary); }
+.adm-warn-square { width: 6px; height: 6px; border-radius: 1px; background: var(--red); flex: none; }
+.adm-warn-badge {
+  margin-left: auto; min-width: 20px; height: 18px; padding: 0 6px; border-radius: 9px;
+  background: #e9f2ff; color: var(--primary); font-size: 11px; font-weight: 600;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.adm-warn-item {
+  display: flex; align-items: center; gap: 8px; padding: 6px 0 6px 13px;
+  font-size: 11.8px; color: var(--text-3); cursor: pointer;
+}
+.adm-warn-item:hover { color: var(--primary); }
+.adm-warn-item i { width: 4px; height: 4px; border-radius: 50%; background: #b9c5d6; flex: none; }
+.adm-warn-summary {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-bottom: 12px; font-size: 13px; color: var(--text-1);
+}
+.adm-warn-summary b { color: var(--primary); font-size: 16px; font-family: var(--font-num); margin: 0 2px; }
+
+/* ---------------- 右栏：部门资产领用 ---------------- */
+.adm-use-list { padding: 4px 0 8px; }
+.adm-use-row {
+  display: flex; align-items: center; gap: 14px; padding: 12px 18px;
+  border-bottom: 1px solid #f1f4f8;
+}
+.adm-use-row:last-child { border-bottom: none; }
+.adm-use-main { flex: 1; min-width: 0; }
+.adm-use-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.adm-use-dept { font-size: 12.5px; color: var(--text-1); font-weight: 500; }
+.adm-use-count { font-size: 11.5px; color: var(--text-2); font-family: var(--font-num); }
+.adm-use-progress { margin-top: 7px; }
+.adm-use-progress .progress { height: 5px; }
+.adm-use-date { font-size: 11px; color: var(--text-3); margin-top: 5px; }
+.adm-use-row .btn { flex: none; }
+
+/* 刷新图标动效 */
+.icon-refresh.spin .icon { animation: admSpin .6s linear; }
+@keyframes admSpin { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+
+/* ---------------- 图表 ---------------- */
+.admin-page .grid-2 > .card { margin-top: 0; }
+.admin-page .chart.sm { height: 208px; }

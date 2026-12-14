@@ -1,0 +1,98 @@
+/* ============================================================
+   中建数智平台 · 工作桌面样式
+   ============================================================ */
+.workbench .wb-kpi { margin-bottom: var(--card-gap); }
+.wb-kpi .kpi-item { padding: 14px 8px; }
+.wb-kpi .kpi-value { font-size: 23px; }
+.wb-grid { display: grid; grid-template-columns: minmax(0, 1fr) 402px; gap: var(--card-gap); align-items: start; }
+.wb-left, .wb-right { display: flex; flex-direction: column; gap: var(--card-gap); min-width: 0; }
+.wb-two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--card-gap); }
+.wb-two .card + .card { margin-top: 0; }
+
+.wb-todo-table .data-table thead th { padding-top: 8px; padding-bottom: 8px; }
+.wb-todo-table .td-ellipsis { display: inline-block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: middle; }
+.wb-todo-table .data-table tbody tr { cursor: pointer; }
+.wb-todo-table .data-table tbody td { padding-top: 9px; padding-bottom: 9px; }
+.mr6 { margin-right: 6px; }
+
+/* 日历 */
+.cal-card { padding: 14px 16px 6px; }
+.cal-switch { margin-bottom: 6px; }
+.cal-head { display: flex; align-items: center; justify-content: space-between; margin: 8px 0 4px; }
+.cal-nav { display: flex; align-items: center; gap: 2px; }
+.cal-nav .icon-btn { width: 26px; height: 26px; }
+.cal-title { font-size: 14px; font-weight: 700; color: var(--text-1); min-width: 92px; text-align: center; font-family: var(--font-num); }
+.cal-today-link { font-size: 11.5px; color: var(--primary); cursor: pointer; }
+.cal-week { display: grid; grid-template-columns: repeat(7, 1fr); padding: 4px 0; border-bottom: 1px solid var(--line); }
+.cal-week span { text-align: center; font-size: 11.5px; color: var(--text-3); padding: 4px 0; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); padding: 6px 0 2px; }
+.cal-cell {
+  height: 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative;
+  font-size: 12.5px; color: var(--text-2); border-radius: 4px; cursor: pointer; font-family: var(--font-num);
+}
+.cal-cell:hover { background: #f2f7fe; }
+.cal-cell.out { color: #c5d0de; }
+.cal-cell.today .cal-day {
+  width: 26px; height: 26px; border-radius: 50%; background: var(--primary); color: #fff;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 8px rgba(31, 111, 214, .35);
+}
+.cal-cell.selected { background: #eaf2fd; }
+.cal-dot { position: absolute; bottom: 3px; width: 4px; height: 4px; border-radius: 50%; background: #7fb3ef; }
+.cal-cell.today .cal-dot { bottom: 1px; }
+.schedule-list { padding: 4px 0 10px; border-top: 1px solid var(--line); margin-top: 2px; }
+.schedule-item { display: flex; align-items: center; gap: 8px; padding: 7px 0; font-size: 12px; }
+.sch-bar { width: 3px; height: 15px; border-radius: 2px; flex: none; }
+.sch-bar.green { background: #22b573; }
+.sch-bar.blue { background: #2f7fe0; }
+.sch-bar.orange { background: #f2a93b; }
+.sch-time { color: var(--text-2); font-family: var(--font-num); font-size: 11.5px; white-space: nowrap; }
+.sch-title { color: var(--text-1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* 费用 */
+.expense-summary { padding: 12px 18px 0; }
+.expense-top { display: flex; align-items: flex-start; justify-content: space-between; }
+.exp-label { font-size: 12px; color: var(--text-3); }
+.exp-value { font-size: 22px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); margin-top: 2px; }
+.exp-links { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; font-size: 12px; color: var(--primary); }
+.exp-links span { cursor: pointer; }
+.exp-links span:hover { text-decoration: underline; }
+.expense-mid { display: flex; align-items: center; justify-content: space-between; margin: 10px 0 12px; }
+.expense-mid .exp-label b { color: var(--primary); font-size: 14px; margin-left: 4px; font-family: var(--font-num); }
+.exp-btn { background: #eaf2fd; color: #1f6fd6; font-size: 11.5px; padding: 5px 10px; border-radius: 3px; cursor: pointer; }
+.exp-btn:hover { background: #dcebfc; }
+.expense-stats { display: grid; grid-template-columns: repeat(3, 1fr); background: #f7fafd; border: 1px solid #eef3f9; border-radius: 4px; padding: 10px 0; }
+.expense-stats > div { text-align: center; border-right: 1px solid #e8eff7; }
+.expense-stats > div:last-child { border-right: none; }
+.es-val { font-size: 14.5px; font-weight: 700; color: #33415c; font-family: var(--font-num); }
+.es-label { font-size: 10.5px; color: var(--text-3); margin-top: 3px; }
+.expense-list { padding: 6px 18px 14px; }
+.expense-item { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px dashed #eef2f7; }
+.expense-item:last-child { border-bottom: none; }
+.exp-ico { width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex: none; }
+.exp-ico.blue { background: #e9f2ff; color: #1f6fd6; }
+.exp-ico.teal { background: #e6f8f3; color: #18a98b; }
+.exp-ico.orange { background: #fff4e4; color: #e39419; }
+.exp-main { flex: 1; min-width: 0; }
+.exp-title { font-size: 12.8px; color: var(--text-1); font-weight: 500; }
+.exp-sub { font-size: 11px; color: var(--text-3); margin-top: 3px; }
+.exp-amount { font-size: 13px; font-weight: 700; color: #d9454f; font-family: var(--font-num); }
+
+/* 项目动态 */
+.proj-ico { width: 26px; height: 26px; border-radius: 6px; background: #eef5ff; color: #2f7fe0; display: flex; align-items: center; justify-content: center; flex: none; }
+.li-progress { width: 130px; flex: none; }
+.li-progress .progress-num { width: 34px; font-size: 11px; }
+
+@media (max-width: 1440px) {
+  .wb-grid { grid-template-columns: minmax(0, 1fr) 360px; }
+  .wb-two { grid-template-columns: 1fr; }
+}
+
+/* ---------------- 业务中台工作台补充 ---------------- */
+.cf-todo-table .data-table tbody td { padding-top: 9px; padding-bottom: 9px; }
+.cf-todo-table .td-ellipsis { display: inline-block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: middle; }
+.wb-quick-approve { display: flex; flex-direction: column; gap: 8px; }
+.wqa-item { border: 1px solid var(--line); border-radius: 4px; padding: 9px 12px; background: #fbfdff; }
+.wqa-title { font-size: 12.5px; color: var(--text-1); font-weight: 500; }
+.wqa-meta { font-size: 11px; color: var(--text-3); margin: 4px 0 8px; }
+.wqa-btns { display: flex; gap: 6px; }
+.cf-page .cf-stat { min-height: 76px; }

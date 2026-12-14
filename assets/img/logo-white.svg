@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a97f3"/><stop offset=".6" stop-color="#1f6fd6"/><stop offset="1" stop-color="#0d4fa5"/></linearGradient></defs>
+  <rect x="0" y="4" width="40" height="40" rx="9" fill="url(#g)"/>
+  <path d="M11 34V20L20 15l9 5v14" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 23v11M20 21v13M25 23v11M8 34h24" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="52" y="26" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#fff" letter-spacing="1">中建数智平台</text>
+  <text x="53" y="39" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="8" fill="rgba(255,255,255,.6)" letter-spacing="1.5">CSCEC DIGITAL INTELLIGENCE PLATFORM</text>
+</svg>

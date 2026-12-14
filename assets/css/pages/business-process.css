@@ -1,0 +1,138 @@
+/* ============================================================
+   中建数智平台 · 业务过程页样式
+   ============================================================ */
+.business-process-page .bp-kpi { margin-bottom: var(--card-gap); }
+.business-process-page .bp-main-card { margin-bottom: var(--card-gap); }
+.business-process-page .bp-dataflow-card { margin-bottom: var(--card-gap); }
+
+/* ---------------- 端到端业务过程 ---------------- */
+.bp-stages { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 12px; }
+.bp-stage { position: relative; cursor: pointer; }
+.bp-stage-head {
+  height: 46px; border-radius: 6px 6px 0 0; color: #fff; display: flex; align-items: center; gap: 7px;
+  padding: 0 12px; position: relative; overflow: hidden;
+}
+.bp-stage-head::after {
+  content: ""; position: absolute; right: -16px; top: -22px; width: 58px; height: 58px; border-radius: 50%;
+  background: rgba(255, 255, 255, .12);
+}
+.bp-stage-head.blue { background: linear-gradient(120deg, #1f6fd6, #3f8cf2); }
+.bp-stage-head.cyan { background: linear-gradient(120deg, #159ecb, #23b7e5); }
+.bp-stage-head.green { background: linear-gradient(120deg, #199b62, #22b573); }
+.bp-stage-head.orange { background: linear-gradient(120deg, #e08d18, #f2a93b); }
+.bp-stage-head.teal { background: linear-gradient(120deg, #159e8f, #21b3a3); }
+.bp-stage-head.purple { background: linear-gradient(120deg, #6557e0, #8a7ff5); }
+.bp-stage-head.pink { background: linear-gradient(120deg, #d95c8e, #ef6fa2); }
+.bp-stage-ico { display: flex; opacity: .95; }
+.bp-stage-name { font-size: 14px; font-weight: 600; letter-spacing: 1px; }
+.bp-stage-no { margin-left: auto; font-size: 10.5px; font-family: var(--font-num); color: rgba(255, 255, 255, .65); }
+.bp-stage-body {
+  border: 1px solid var(--line); border-top: none; border-radius: 0 0 6px 6px; background: #fbfdff;
+  padding: 10px; min-height: 218px; display: flex; flex-direction: column;
+}
+.bp-stage:hover .bp-stage-body { background: #f6faff; border-color: #d6e6f8; }
+.bp-stage-owner { display: flex; align-items: center; gap: 4px; font-size: 10.5px; color: var(--text-3); padding-bottom: 8px; border-bottom: 1px dashed #edf2f8; }
+.bp-stage-flows { flex: 1; padding: 6px 0; }
+.bp-flow-item {
+  display: flex; align-items: center; gap: 4px; padding: 6px 6px; border-radius: 4px; font-size: 11.5px; color: var(--text-2);
+  cursor: pointer; transition: background .15s, color .15s;
+}
+.bp-flow-item span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bp-flow-item .icon { color: #9fb3cc; }
+.bp-flow-item:hover { background: #eaf3fd; color: var(--primary); }
+.bp-flow-item:hover .icon { color: var(--primary); }
+.bp-stage-metrics { border-top: 1px dashed #edf2f8; padding-top: 7px; }
+.bp-stage-metric { display: flex; align-items: center; justify-content: space-between; padding: 3px 2px; font-size: 10.5px; color: var(--text-3); }
+.bp-stage-metric b { color: var(--text-1); font-family: var(--font-num); font-size: 11.5px; font-weight: 600; }
+.bp-stage-arrow {
+  position: absolute; right: -13px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; border-radius: 50%;
+  background: #fff; border: 1px solid #dce8f5; color: #9db4d0; display: flex; align-items: center; justify-content: center; z-index: 3;
+}
+
+/* ---------------- 数据流转 ---------------- */
+.bp-dataflow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.bp-df-col { position: relative; background: linear-gradient(160deg, #f8fbff, #fff); border: 1px solid #e7eff9; border-radius: 8px; padding: 16px; }
+.bp-df-head { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; color: var(--text-1); margin-bottom: 12px; }
+.bp-df-ico { width: 28px; height: 28px; border-radius: 8px; background: #eaf3ff; color: var(--primary); display: flex; align-items: center; justify-content: center; }
+.bp-df-items { display: flex; flex-wrap: wrap; gap: 6px; }
+.bp-df-chip { font-size: 11px; color: #4a6a94; background: #f1f6fd; border: 1px solid #e2ecf9; border-radius: 3px; padding: 4px 8px; }
+.bp-df-arrow { position: absolute; right: -13px; top: 50%; transform: translateY(-50%); color: #b8cce4; z-index: 2; }
+
+/* ---------------- 流程效率表 ---------------- */
+.bp-timely { width: 130px; }
+.bp-timely .progress-row { gap: 8px; }
+.bp-timely .progress-num { width: 40px; }
+
+/* ---------------- 右侧指标 ---------------- */
+.bp-metrics { display: grid; grid-template-columns: 1fr 1fr; }
+.bp-metric-item { display: flex; align-items: center; gap: 10px; padding: 14px 14px; border-bottom: 1px solid #f1f4f8; }
+.bp-metric-item:nth-child(odd) { border-right: 1px solid #f1f4f8; }
+.bp-metric-item:nth-last-child(-n+2) { border-bottom: none; }
+.bp-mi-ico { width: 34px; height: 34px; border-radius: 9px; display: flex; align-items: center; justify-content: center; flex: none; }
+.bp-mi-ico.blue { background: #eaf2ff; color: #1f6fd6; }
+.bp-mi-ico.cyan { background: #e6f8fd; color: #0d9dcb; }
+.bp-mi-ico.teal { background: #e7f8f4; color: #14a08c; }
+.bp-mi-ico.green { background: #e9f8ef; color: #16a35f; }
+.bp-mi-ico.orange { background: #fff4e4; color: #d9860f; }
+.bp-mi-ico.purple { background: #f0edff; color: #6657e8; }
+.bp-mi-value { font-size: 15px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); }
+.bp-mi-label { font-size: 10.5px; color: var(--text-3); margin-top: 3px; }
+
+/* ---------------- 预警 ---------------- */
+.bp-risks { padding: 8px 18px 14px; }
+.bp-risk { display: flex; align-items: flex-start; gap: 8px; padding: 10px 0; border-bottom: 1px dashed #eef2f7; font-size: 12px; color: var(--text-2); line-height: 1.55; }
+.bp-risk:last-child { border-bottom: none; }
+.bp-risk-dot { width: 6px; height: 6px; border-radius: 50%; flex: none; margin-top: 6px; }
+.bp-risk-dot.red { background: var(--red); }
+.bp-risk-dot.orange { background: var(--gold); }
+.bp-risk-dot.blue { background: var(--primary); }
+.bp-risk-text { flex: 1; }
+.bp-risk-link { color: var(--primary); font-size: 11.5px; cursor: pointer; white-space: nowrap; margin-top: 1px; }
+.bp-risk-link:hover { text-decoration: underline; }
+.bp-health-foot { text-align: center; font-size: 11.5px; color: var(--text-3); padding: 0 18px 14px; }
+.bp-health-foot b { color: var(--text-1); font-family: var(--font-num); font-size: 13px; }
+
+@media (max-width: 1500px) {
+  .bp-stages { grid-template-columns: repeat(4, 1fr); }
+  .bp-stage-arrow { display: none; }
+}
+@media (max-width: 1280px) {
+  .bp-stages { grid-template-columns: repeat(3, 1fr); }
+  .bp-dataflow { grid-template-columns: 1fr 1fr; }
+  .bp-df-arrow { display: none; }
+}
+
+/* ---------------- Biz 实时版补充 ---------------- */
+.bp-range { margin-right: 10px; }
+.bp-stage-warn {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 2px;
+  font-size: 10px; color: #d9454f; background: #fdecee; border-radius: 8px; padding: 1px 6px;
+}
+.bp-flow-item em { font-style: normal; font-size: 10px; color: var(--text-3); font-family: var(--font-num); margin-right: 2px; }
+.bp-kpi .unit { font-size: 11px; }
+.business-process-page .card-head { min-height: 46px; }
+
+/* 避免全局悬浮「门户总图」遮挡右栏指标 */
+body:has(.business-process-page) .portal-map-fab { display: none; }
+
+.bp-empty-note {
+  min-height: 200px; display: flex; align-items: center; justify-content: center;
+  color: var(--text-3); font-size: 12px; padding: 20px;
+}
+
+/* ============================================================
+   第二轮：9 大业务域
+   ============================================================ */
+.bp-stages { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.bp-stage-body { min-height: 232px; }
+.bp-stage-foot { border-top: 1px dashed #edf2f8; padding-top: 6px; margin-top: 2px; font-size: 10px; color: var(--text-3); }
+.bp-stage-ok { margin-left: auto; display: inline-flex; align-items: center; gap: 2px; font-size: 10px; color: #14975d; }
+.bp-stage-warn { margin-left: auto; }
+@media (max-width: 1500px) {
+  .bp-stages { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 1280px) {
+  .bp-stages { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.bp-stage-head.gold { background: linear-gradient(120deg, #c58a18, #f2a93b); }

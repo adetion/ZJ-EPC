@@ -1,0 +1,91 @@
+/* ============================================================
+   中建数智平台 · 公文管理 / 档案管理 / 流程看板
+   ============================================================ */
+.docs-page .page-head { margin-bottom: 14px; }
+.docs-kpis { margin-bottom: var(--card-gap); }
+.docs-kpi { border-left-width: 3px; }
+.docs-kpi.blue { border-left-color: var(--primary); }
+.docs-kpi.green { border-left-color: var(--green); }
+.docs-kpi.gray { border-left-color: #9aa9bd; }
+.docs-kpi.orange { border-left-color: var(--gold); }
+.docs-kpi.red { border-left-color: var(--red); }
+.docs-kpi.cyan { border-left-color: #0d9dcb; }
+.docs-kpi.purple { border-left-color: var(--purple); }
+.docs-kpi .cf-stat-value { font-family: var(--font-num); }
+.docs-main-card { margin-bottom: var(--card-gap); }
+
+/* 工具栏 */
+.docs-toolbar {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 12px 18px; border-bottom: 1px solid var(--line); background: #fcfdff;
+}
+.docs-toolbar .filter-bar { flex: 1; min-width: 0; }
+.docs-search { width: 260px; height: 32px; }
+.docs-search input { font-size: 12.5px; }
+.docs-toolbar-actions { display: flex; align-items: center; gap: 8px; }
+
+/* 表格 */
+.docs-table tbody tr { cursor: pointer; }
+.docs-table tbody tr:hover { background: #f7faff; }
+.docs-title { font-size: 13px; font-weight: 500; color: var(--text-1); line-height: 1.5; display: flex; align-items: center; flex-wrap: wrap; }
+.docs-sub { font-size: 11.5px; color: var(--text-3); margin-top: 3px; line-height: 1.5; }
+.docs-ops { white-space: nowrap; }
+.docs-ops .btn + .btn { margin-left: 2px; }
+.docs-table .table-empty { padding: 40px 0; }
+
+/* 详情抽屉 */
+.docs-detail { font-size: 12.8px; }
+.docs-detail-body { min-height: 120px; padding: 4px 0; }
+.docs-detail .detail-row span { width: 110px; }
+.docs-sec-title {
+  display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--text-1);
+  margin: 18px 0 10px; padding-left: 8px; border-left: 3px solid var(--primary); line-height: 1.3;
+}
+.docs-sec-title:first-child { margin-top: 4px; }
+.docs-text { font-size: 12.8px; color: #3d4c66; line-height: 1.8; }
+.docs-detail-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line-strong); }
+.docs-flow-head {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  font-size: 12.5px; color: var(--text-2); padding: 10px 12px; background: #f6f9fe; border: 1px solid #e5eefb; border-radius: 5px;
+}
+.docs-flow-head .icon { color: var(--primary); }
+.docs-flow-head .btn { margin-left: auto; }
+.docs-timeline { margin-top: 12px; }
+.docs-timeline .timeline-content { background: #f8fafd; border: 1px solid #eef2f7; border-radius: 4px; padding: 6px 10px; font-size: 12px; color: var(--text-2); }
+.docs-files { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.docs-ann-meta { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--text-3); padding-bottom: 12px; border-bottom: 1px dashed var(--line-strong); }
+.docs-ann-body { padding-top: 12px; }
+
+/* 流程看板 */
+.bf-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--card-gap); margin-bottom: var(--card-gap); align-items: start; }
+.bf-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.bf-grid .card { margin-top: 0; }
+.bf-grid .chart { height: 236px; }
+.bf-rank {
+  width: 20px; height: 20px; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 11px; font-family: var(--font-num); font-weight: 600; color: var(--text-3); background: #f1f4f9;
+}
+.bf-rank.top { background: #fdecee; color: var(--red); }
+.bf-task-item {
+  display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border: 1px solid var(--line);
+  border-radius: 6px; margin-bottom: 10px; background: #fcfdff;
+}
+.bf-task-item:last-child { margin-bottom: 0; }
+.bf-task-main { flex: 1; min-width: 0; }
+.bf-task-item .btn { flex: none; }
+.bf-page .docs-kpis { margin-bottom: var(--card-gap); }
+
+/* 档案统计 */
+.arc-stats .grid-2 { margin-bottom: var(--card-gap); }
+.arc-stats .card { margin-top: 0; }
+.arc-stats .chart { height: 236px; }
+.arc-page .docs-table tbody tr { cursor: pointer; }
+
+@media (max-width: 1440px) {
+  .docs-search { width: 210px; }
+  .bf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 1280px) {
+  .bf-grid, .bf-grid-3 { grid-template-columns: 1fr; }
+  .bf-grid .chart { height: 200px; }
+}

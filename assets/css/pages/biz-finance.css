@@ -1,0 +1,44 @@
+/* ============================================================
+   中建数智平台 · 费控中心 页面样式（复用 biz-purchase.css 的 .biz-* 基础样式）
+   ============================================================ */
+
+/* 统计卡强调色 */
+.bizf-page .biz-stat:nth-child(1) { border-left-color: var(--primary); }
+.bizf-page .biz-stat.cyan { border-left-color: var(--cyan); }
+.bizf-page .biz-stat.gold { border-left-color: var(--gold); }
+.bizf-page .biz-stat.green { border-left-color: var(--green); }
+.bizf-page .biz-stat.purple { border-left-color: var(--purple); }
+.bizf-page .biz-stat.teal { border-left-color: var(--teal); }
+
+/* 预算执行表 */
+.biz-budget-top { display: flex; align-items: center; gap: 24px; padding: 14px 18px; border-bottom: 1px solid var(--line); }
+.biz-budget-summary { display: flex; gap: 48px; flex: none; }
+.biz-budget-big { font-size: 22px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); margin-top: 4px; letter-spacing: -.3px; }
+.biz-budget-big span { font-size: 11px; font-weight: 400; color: var(--text-3); margin-left: 3px; }
+.biz-budget-chart { flex: 1; min-width: 0; height: 132px; }
+.biz-budget-chart .chart.xs { height: 132px; }
+.biz-rate { display: flex; align-items: center; gap: 10px; }
+.biz-rate .progress { flex: 1; height: 6px; }
+.biz-rate span { width: 44px; text-align: right; font-size: 12px; color: var(--text-2); font-family: var(--font-num); }
+.biz-budget-tip { font-size: 11.5px; color: var(--text-3); margin-left: 10px; }
+.biz-budget-tip.over { color: var(--red); font-weight: 500; }
+
+/* 报销表单 */
+.bizf-page .biz-items-table td { padding: 8px 10px; }
+.bizf-page .form-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* ============================================================
+   第二轮 · 财务看板
+   ============================================================ */
+.bizf-board .biz-stat:nth-child(1) { border-left-color: var(--primary); }
+.bizf-board .biz-stat.cyan { border-left-color: var(--cyan); }
+.bizf-board .biz-stat.gold { border-left-color: var(--gold); }
+.bizf-board .biz-stat.green { border-left-color: var(--green); }
+.bizf-board .biz-stat.purple { border-left-color: var(--purple); }
+.bizf-board .biz-stat.teal { border-left-color: var(--teal); }
+.bizf-board .biz-budget-big { font-size: 22px; }
+.bizf-board .biz-rate { display: flex; align-items: center; gap: 10px; }
+.bizf-board .biz-rate .progress { flex: 1; height: 6px; }
+.bizf-board .biz-rate span { width: 44px; text-align: right; font-size: 12px; color: var(--text-2); font-family: var(--font-num); }
+.bizf-board .biz-stats { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+@media (max-width: 1500px) { .bizf-board .biz-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

@@ -1,0 +1,210 @@
+/* ============================================================
+   中建数智平台 · 业务中台页面通用样式（采购中心 / 供应商 / 费控 / 行政资源共用）
+   本文件由业务域三（采购）维护，其他业务页面可直接复用 .biz-* 类
+   ============================================================ */
+
+.biz-page .page-head { margin-bottom: 14px; }
+.biz-page .cf-stats { margin-bottom: 0; }
+
+/* ---------------- 统计卡 ---------------- */
+.biz-stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.biz-stat {
+  background: #fff; border-radius: var(--radius); box-shadow: var(--shadow-card);
+  padding: 13px 16px 12px; border-left: 3px solid var(--primary); min-width: 0;
+}
+.biz-stat-label { font-size: 11.8px; color: var(--text-3); display: flex; align-items: center; gap: 5px; white-space: nowrap; }
+.biz-stat-value { font-size: 21px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); margin-top: 5px; white-space: nowrap; letter-spacing: -.3px; }
+.biz-stat-value span { font-size: 11px; font-weight: 400; color: var(--text-3); margin-left: 2px; }
+.biz-stat-sub { font-size: 10.8px; color: var(--text-3); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.biz-stat:nth-child(2) { border-left-color: var(--cyan); }
+.biz-stat:nth-child(3) { border-left-color: var(--teal); }
+.biz-stat:nth-child(4) { border-left-color: var(--gold); }
+.biz-stat:nth-child(5) { border-left-color: var(--purple); }
+.biz-stat:nth-child(6) { border-left-color: var(--green); }
+@media (max-width: 1440px) { .biz-stats { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---------------- 页签与工具栏 ---------------- */
+.biz-center { overflow: hidden; }
+.biz-tabs { display: flex; align-items: center; gap: 22px; padding: 0 18px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.biz-tabs::-webkit-scrollbar { display: none; }
+.biz-tab {
+  height: 45px; display: inline-flex; align-items: center; gap: 6px; font-size: 13px;
+  color: var(--text-2); cursor: pointer; white-space: nowrap; position: relative; transition: color .15s;
+}
+.biz-tab .icon { color: var(--text-3); }
+.biz-tab:hover { color: var(--primary); }
+.biz-tab:hover .icon { color: var(--primary); }
+.biz-tab.active { color: var(--primary); font-weight: 600; }
+.biz-tab.active .icon { color: var(--primary); }
+.biz-tab.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--primary); border-radius: 2px; }
+.biz-toolbar { display: flex; align-items: center; gap: 10px; padding: 12px 18px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.biz-toolbar .search-box { width: 300px; }
+.biz-toolbar .spacer { flex: 1; }
+.biz-toolbar .select { width: auto; min-width: 132px; }
+
+/* ---------------- 表格 ---------------- */
+.biz-table-wrap { width: 100%; }
+.biz-page .biz-table thead th { background: #f7f9fc; white-space: nowrap; }
+.biz-page .biz-table tbody td { padding-top: 11px; padding-bottom: 11px; }
+.biz-title { color: var(--text-1); font-weight: 500; display: inline-block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
+.biz-actions { display: flex; gap: 4px; flex-wrap: nowrap; }
+.biz-actions .btn { height: 24px; padding: 0 8px; font-size: 11.5px; }
+.biz-empty { padding: 40px 0; }
+.biz-hint {
+  display: flex; align-items: center; gap: 8px; margin: 12px 18px 0; padding: 9px 14px;
+  border-radius: 4px; background: #f0f7ff; border: 1px solid #d6e8fb; color: #36618f; font-size: 12.3px;
+}
+.biz-hint.warn { background: #fff8ec; border-color: #f7e2b8; color: #9c6d0e; }
+.biz-hint b { font-family: var(--font-num); }
+.biz-page .pager { padding: 10px 18px; }
+
+/* ---------------- 询价比价 ---------------- */
+.biz-compare { padding: 14px 18px 18px; }
+.biz-compare-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.biz-compare-head .spacer { flex: 1; }
+.biz-compare-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.biz-quote {
+  border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px;
+  background: #fff; position: relative; transition: border-color .15s, box-shadow .15s;
+}
+.biz-quote:hover { border-color: #bcd8f8; box-shadow: 0 4px 16px rgba(24, 74, 150, .08); }
+.biz-quote.selected { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(31, 111, 214, .12); }
+.biz-quote.best { background: linear-gradient(160deg, #f8fffb, #fff); }
+.biz-quote-head { display: flex; align-items: center; gap: 8px; }
+.biz-quote-sup { font-size: 13px; font-weight: 600; color: var(--text-1); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.biz-quote-price { font-size: 24px; font-weight: 700; color: var(--primary); font-family: var(--font-num); margin: 10px 0 8px; letter-spacing: -.5px; }
+.biz-quote-price span { font-size: 11px; font-weight: 400; color: var(--text-3); margin-left: 3px; }
+.biz-quote-meta { font-size: 12px; color: var(--text-2); }
+.biz-quote-meta > div { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px dashed #f0f3f7; }
+.biz-quote-meta > div:last-child { border-bottom: none; }
+.biz-quote-meta b { color: var(--text-1); font-weight: 500; }
+.biz-quote-remark { font-size: 11.5px; color: var(--text-3); line-height: 1.6; margin-top: 8px; min-height: 34px; }
+.biz-quote-actions { display: flex; gap: 8px; margin-top: 10px; }
+.biz-quote-actions .btn { flex: 1; }
+
+/* ---------------- 统计页 ---------------- */
+.biz-stats-detail { padding: 14px 18px 18px; }
+.biz-stats-detail .grid-2 > .card,
+.biz-stats-detail .grid-3 > .card { margin-top: 0; }
+.biz-stats-detail .chart.sm { height: 216px; }
+.biz-stats-detail .chart.xs { height: 160px; }
+.biz-rank-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px dashed #f0f3f7; font-size: 12.3px; }
+.biz-rank-row:last-child { border-bottom: none; }
+.biz-rank-no { width: 18px; height: 18px; border-radius: 4px; background: #f1f5fb; color: var(--text-3); font-size: 11px; display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-num); }
+.biz-rank-row:nth-child(1) .biz-rank-no { background: linear-gradient(140deg, #ffd76a, #f2a93b); color: #fff; }
+.biz-rank-row:nth-child(2) .biz-rank-no { background: linear-gradient(140deg, #d3dbe6, #a9b7c9); color: #fff; }
+.biz-rank-row:nth-child(3) .biz-rank-no { background: linear-gradient(140deg, #f0c08a, #d99a5b); color: #fff; }
+.biz-rank-name { width: 108px; color: var(--text-1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.biz-rank-bar { flex: 1; height: 6px; background: #eef2f7; border-radius: 4px; overflow: hidden; }
+.biz-rank-bar i { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, #7fb5f0, #2f7fe0); }
+.biz-rank-val { width: 64px; text-align: right; color: var(--text-2); font-family: var(--font-num); font-size: 11.8px; }
+
+/* ---------------- 表单 / 详情（中心页共用） ---------------- */
+.biz-items-head { display: flex; align-items: center; justify-content: space-between; margin: 14px 0 8px; }
+.biz-items-head .cf-section-title { margin: 0; }
+.biz-items-table { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.biz-items-table thead th { background: #f7f9fc; }
+.biz-items-table td { padding: 8px 10px; }
+.biz-items-table .input-sm { width: 100%; }
+.biz-form-total { text-align: right; font-size: 13px; color: var(--text-2); margin: 10px 0 12px; }
+.biz-form-total b { font-size: 18px; color: var(--primary); font-family: var(--font-num); margin: 0 3px; }
+.biz-detail-head { display: flex; align-items: center; gap: 8px; padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 10px; }
+.biz-detail-head .tag { margin: 0 6px; }
+.biz-detail-remark { font-size: 12.3px; color: var(--text-2); background: #f7fafd; border-radius: 4px; padding: 10px 14px; line-height: 1.7; }
+.biz-flow-head { display: flex; align-items: center; gap: 8px; }
+.biz-flow-head b { font-size: 13px; }
+.biz-flow-actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 10px; }
+
+/* ---------------- 供应商详情 / 评级 ---------------- */
+.biz-tag-list { display: flex; gap: 6px; flex-wrap: wrap; }
+.biz-qual-list { display: flex; flex-direction: column; }
+.biz-qual-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px dashed #f0f3f7; font-size: 12.5px; }
+.biz-qual-row:last-child { border-bottom: none; }
+.biz-qual-row .biz-qual-name { flex: 1; color: var(--text-1); }
+.biz-rating-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; }
+.biz-rating-item .biz-rating-label { font-size: 12px; color: var(--text-2); display: flex; justify-content: space-between; }
+.biz-rating-item .biz-rating-label b { font-family: var(--font-num); color: var(--text-1); }
+.biz-rating-item .progress { margin-top: 6px; height: 7px; }
+.biz-rating-total { font-size: 30px; font-weight: 700; font-family: var(--font-num); color: var(--primary); line-height: 1; }
+.biz-rating-total span { font-size: 12px; color: var(--text-3); font-weight: 400; margin-left: 4px; }
+.biz-coop-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px dashed #f0f3f7; font-size: 12.3px; }
+.biz-coop-row:last-child { border-bottom: none; }
+.biz-coop-row .biz-coop-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-1); }
+.biz-coop-row .biz-coop-amount { font-family: var(--font-num); color: var(--text-2); }
+
+/* ============================================================
+   第二轮 · 业务看板通用样式（采购/财务/行政看板共用）
+   ============================================================ */
+
+/* ---------------- 任务看板 ---------------- */
+.board-page .biz-stats,
+.bizp-board .biz-stats,
+.bizf-board .biz-stats,
+.biza-board .biz-stats { margin-bottom: 14px; }
+.bd2-kanban { display: flex; gap: 10px; overflow-x: auto; padding: 14px 18px 18px; }
+.bd2-col { flex: 1; min-width: 172px; background: #f5f8fc; border: 1px solid #e7eef7; border-radius: 6px; }
+.bd2-col-head {
+  height: 38px; display: flex; align-items: center; gap: 7px; padding: 0 12px;
+  font-size: 12.5px; font-weight: 600; color: #33415c; border-bottom: 1px solid #e7eef7;
+}
+.bd2-dot { width: 7px; height: 7px; border-radius: 50%; background: #9aa9bd; }
+.bd2-col-head.blue .bd2-dot { background: #2f7fe0; }
+.bd2-col-head.cyan .bd2-dot { background: #23b7e5; }
+.bd2-col-head.purple .bd2-dot { background: #7a6ff0; }
+.bd2-col-head.orange .bd2-dot { background: #f2a93b; }
+.bd2-col-head.green .bd2-dot { background: #22b573; }
+.bd2-count { margin-left: auto; font-size: 11px; color: #8a99ad; font-family: var(--font-num); }
+.bd2-col-body { padding: 8px; display: flex; flex-direction: column; gap: 7px; min-height: 260px; }
+.bd2-card {
+  background: #fff; border: 1px solid #e8eef7; border-radius: 5px; padding: 9px 11px;
+  cursor: pointer; transition: box-shadow .15s, transform .15s;
+}
+.bd2-card:hover { box-shadow: 0 6px 18px rgba(20, 60, 120, .12); transform: translateY(-1px); }
+.bd2-card-title { font-size: 12.2px; color: #1d2b45; font-weight: 500; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.bd2-card-meta { font-size: 10.8px; color: #8a99ad; margin-top: 5px; display: flex; gap: 8px; flex-wrap: wrap; }
+.bd2-card-foot { display: flex; align-items: center; gap: 6px; margin-top: 6px; }
+.bd2-amount { font-family: var(--font-num); font-size: 11.5px; color: #1f6fd6; font-weight: 600; }
+.bd2-card-foot .tag { margin-left: auto; font-size: 10px; height: 18px; }
+.bd2-empty { text-align: center; color: #b3bfd0; font-size: 11px; padding: 20px 0; }
+.bd2-more { text-align: center; font-size: 11px; color: var(--primary); cursor: pointer; padding: 2px 0; }
+.bd2-sum { font-size: 10.8px; color: #8a99ad; text-align: right; padding: 8px 4px 2px; border-top: 1px dashed #e7eef7; margin-top: auto; }
+
+/* ---------------- 询价比价 ---------------- */
+.bd2-quote-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.bd2-quote { border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; background: #fff; }
+.bd2-quote.best { background: linear-gradient(160deg, #f7fffb, #fff); border-color: #cdeeda; }
+.bd2-quote.selected { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(31, 111, 214, .12); }
+.bd2-quote-head { display: flex; align-items: center; gap: 6px; }
+.bd2-quote-head b { font-size: 12.6px; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bd2-quote-price { font-size: 22px; font-weight: 700; color: var(--primary); font-family: var(--font-num); margin: 8px 0 6px; letter-spacing: -.4px; }
+.bd2-quote-price span { font-size: 11px; font-weight: 400; color: var(--text-3); margin-left: 3px; }
+.bd2-quote-meta { display: flex; gap: 14px; font-size: 11.5px; color: var(--text-3); }
+.bd2-quote-meta b { color: var(--text-1); font-weight: 500; }
+
+/* ---------------- 行政看板 ---------------- */
+.bd2-room-grid, .bd2-vehicle-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 14px 18px 0; }
+.bd2-room, .bd2-vehicle { border: 1px solid var(--line); border-radius: 6px; padding: 11px 13px; background: linear-gradient(160deg, #fbfdff, #fff); }
+.bd2-room.busy { background: linear-gradient(160deg, #fffaf3, #fff); }
+.bd2-room-head { display: flex; align-items: center; gap: 8px; }
+.bd2-room-head b { font-size: 12.6px; display: flex; align-items: center; gap: 5px; flex: 1; min-width: 0; }
+.bd2-room-head b .icon { color: var(--primary); }
+.bd2-room-meta, .bd2-vehicle-meta { font-size: 11px; color: var(--text-3); margin-top: 5px; }
+.bd2-room-slots { min-height: 42px; margin: 7px 0; }
+.bd2-slot { display: flex; align-items: center; gap: 6px; font-size: 11px; background: #fdf3e6; color: var(--text-2); border-radius: 3px; padding: 4px 6px; margin-bottom: 4px; }
+.bd2-slot span { color: #b87513; font-family: var(--font-num); flex: none; }
+.bd2-slot.empty { background: #f2f8f4; color: #2a8a5f; }
+.bd2-vehicle-head { display: flex; align-items: center; gap: 8px; }
+.bd2-vehicle-head b { flex: 1; font-size: 13px; font-family: var(--font-num); }
+.bd2-vehicle-trip { font-size: 11.2px; color: var(--text-2); margin-top: 7px; min-height: 26px; }
+
+/* ---------------- 库存 / 余座 / 风险 ---------------- */
+.bd2-stock { font-size: 12px; color: var(--text-1); font-family: var(--font-num); }
+.bd2-stock b { font-size: 14px; }
+.bd2-stock.warn b { color: var(--red); }
+.bd2-seat { font-size: 12px; color: var(--text-2); font-family: var(--font-num); }
+.bd2-seat b { color: var(--text-1); font-size: 14px; }
+.bd2-risk { display: flex; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px dashed #f0f3f7; font-size: 12px; }
+.bd2-risk:last-child { border-bottom: none; }
+.bd2-risk-text { flex: 1; min-width: 0; color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bd2-risk-amt { font-family: var(--font-num); color: var(--text-1); }
+.bizp-board .chart.xs, .bizf-board .chart.xs, .biza-board .chart.xs { height: 160px; }

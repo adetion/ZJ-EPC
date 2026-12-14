@@ -1,0 +1,120 @@
+/* ============================================================
+   中建数智平台 · 合同中心（biz-contract.css）
+   ============================================================ */
+
+.bc-page .bc-stats { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.bc-page .cf-stat.danger { border-left-color: var(--red); }
+.bc-page .cf-stat.danger .cf-stat-label { color: #b8434d; }
+.bc-page .mr6 { margin-right: 6px; }
+
+/* ---------------- 列表表格 ---------------- */
+.bc-page .bc-table { font-size: 12.8px; }
+.bc-page .bc-table thead th { white-space: nowrap; }
+.bc-page .bc-table tbody td { white-space: nowrap; }
+.bc-page .bc-table tbody tr { cursor: pointer; }
+.bc-page .bc-name { display: inline-block; max-width: 320px; vertical-align: middle; color: var(--text-1); font-weight: 500; }
+.bc-page .bc-table tbody tr:hover .bc-name { color: var(--primary); }
+.bc-page .bc-row-actions { white-space: nowrap; }
+.bc-page .bc-row-actions .btn + .btn { margin-left: 4px; }
+.bc-progress { display: flex; align-items: center; gap: 8px; }
+.bc-progress .progress { width: 82px; flex: none; height: 5px; }
+.bc-progress span { font-size: 11.5px; color: var(--text-2); font-family: var(--font-num); }
+
+/* ---------------- 详情页 ---------------- */
+.bc-page .page-head { margin-bottom: 14px; }
+.bc-page .page-head .page-title { font-size: 18px; }
+.bc-page .page-head .page-desc { margin-top: 4px; }
+.bc-action-bar { gap: 8px; padding: 10px 12px; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow-card); }
+.bc-action-bar .btn .icon { width: 14px; height: 14px; }
+.bc-detail-card { padding: 0; }
+.bc-detail-card .bc-tabs { margin: 0; padding: 0 18px; }
+.bc-detail-body { padding: 16px 18px 20px; min-height: 260px; }
+.bc-tab-dot {
+  display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--red); margin-left: 5px; vertical-align: 1px;
+}
+.bc-grid2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.bc-grid2 .cf-card { margin-bottom: 0; }
+.bc-page .detail-list .detail-row span { width: 96px; flex: none; }
+.bc-page .detail-list .detail-row b { min-width: 0; word-break: break-all; }
+
+.bc-metric { display: flex; align-items: center; gap: 12px; padding: 7px 0; }
+.bc-metric > span { width: 76px; flex: none; font-size: 12.5px; color: var(--text-2); }
+.bc-metric .progress-row { flex: 1; }
+
+.bc-mini-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+  margin-top: 12px; background: var(--line); border: 1px solid var(--line); border-radius: 5px; overflow: hidden;
+}
+.bc-mini-grid > div { background: #f9fbfe; padding: 11px 14px; min-width: 0; }
+.bc-mini-grid label { display: block; font-size: 11.5px; color: var(--text-3); margin-bottom: 4px; }
+.bc-mini-grid b { font-size: 15.5px; font-weight: 600; color: var(--text-1); }
+
+.bc-flow-line {
+  display: flex; align-items: center; gap: 10px; padding: 7px 0;
+  border-bottom: 1px dashed #eef2f7; font-size: 12.5px; color: var(--text-2);
+}
+.bc-flow-line:last-child { border-bottom: none; }
+.bc-flow-line > span:first-child { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bc-clauses > div { padding: 8px 0; border-bottom: 1px dashed #eef2f7; }
+.bc-clauses > div:last-child { border-bottom: none; }
+.bc-clauses b { display: block; font-size: 12.5px; color: var(--text-1); }
+.bc-clauses p { margin-top: 4px; font-size: 12px; color: var(--text-3); line-height: 1.7; }
+
+.bc-plan-summary { margin-bottom: 4px; }
+.bc-file { display: inline-flex; align-items: center; gap: 8px; color: var(--text-1); }
+.bc-file i { display: inline-flex; color: var(--primary); }
+
+/* ---------------- 审批办理 ---------------- */
+.bc-pending { border: 1px solid #f3e2c4; background: #fffdf8; }
+.bc-pending .cf-section-title { color: #9c6d0e; }
+.bc-pending-row {
+  display: flex; align-items: center; gap: 14px; padding: 10px 0;
+  border-bottom: 1px dashed #f3e7cf;
+}
+.bc-pending-row:last-of-type { border-bottom: none; }
+.bc-pending-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.bc-pending-main b { font-size: 13px; color: var(--text-1); }
+.bc-flow-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.bc-flow-head .mono { margin-left: auto; }
+
+/* ---------------- 弹窗 ---------------- */
+.bc-modal-summary {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: 5px;
+  overflow: hidden; margin-bottom: 15px;
+}
+.bc-modal-summary > div { background: #f7fafd; padding: 10px 12px; min-width: 0; }
+.bc-modal-summary label { display: block; font-size: 11.5px; color: var(--text-3); margin-bottom: 3px; }
+.bc-modal-summary b { font-size: 14px; font-weight: 600; color: var(--text-1); word-break: break-all; }
+
+@media (max-width: 1440px) {
+  .bc-page .bc-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ============================================================
+   第二轮 · 合同看板（board-contract.js）
+   ============================================================ */
+.board-page.board-contract .cf-stats { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.board-page.board-contract [data-bd-views] { display: none; }
+.board-page.board-contract .bd-tabs-card { padding-bottom: 6px; }
+.board-page.board-contract .bd-tabs-card > .tabs-line { margin: 0 16px 10px; }
+.board-page.board-contract .bd-tabs-card > [data-bd-body] { padding: 0 16px; }
+
+.cba-board .cba-col { width: 236px; }
+.cba-board .bd-col-body { min-height: 240px; }
+.cba-card { cursor: grab; }
+.cba-card:active { cursor: grabbing; }
+.cba-tpl-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.cba-tpl { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 13px 14px; }
+.cba-tpl:hover { border-color: #c9dcf5; box-shadow: 0 4px 14px rgba(20, 60, 120, .08); }
+.cba-tpl-head { display: flex; align-items: flex-start; gap: 10px; }
+.cba-tpl-ico { width: 34px; height: 34px; border-radius: 8px; flex: none; background: #eef5ff; color: var(--primary); display: flex; align-items: center; justify-content: center; }
+.cba-tpl-name { font-size: 13px; font-weight: 600; color: var(--text-1); }
+.cba-tpl-meta { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 11.5px; color: var(--text-3); margin: 10px 0 8px; }
+
+@media (max-width: 1440px) {
+  .board-page.board-project .cf-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .board-page.board-contract .cf-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cba-tpl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

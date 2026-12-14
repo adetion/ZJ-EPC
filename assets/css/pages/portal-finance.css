@@ -1,0 +1,160 @@
+/* ============================================================
+   中建数智平台 · 财务门户 页面样式
+   ============================================================ */
+
+.finance-page .portal-stack > .card + .card,
+.finance-page .portal-stack > .fin-profile + .card { margin-top: 0; }
+
+/* ---------------- 流程中心 ---------------- */
+.fin-flow-card .fin-flow-list { padding: 2px 0 10px; }
+.fin-flow-row {
+  display: flex; align-items: center; gap: 16px;
+  padding: 13px 18px; border-bottom: 1px solid #f1f4f8;
+  cursor: pointer; transition: background .12s;
+}
+.fin-flow-row:last-child { border-bottom: none; }
+.fin-flow-row:hover { background: #f7faff; }
+.fin-flow-title {
+  flex: 1; min-width: 0; font-size: 12.8px; color: #33415c;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.fin-flow-row:hover .fin-flow-title { color: var(--primary); }
+.fin-flow-creator { width: 132px; flex: none; font-size: 12.5px; color: var(--text-2); white-space: nowrap; }
+.fin-flow-date { width: 88px; flex: none; text-align: right; font-size: 12.5px; color: var(--text-3); }
+.fin-flow-card #finFlowBody { min-height: 213px; }
+
+/* ---------------- 预算执行情况 ---------------- */
+.fin-dept { font-weight: 500; color: var(--text-1); }
+.fin-unit { font-size: 11px; color: var(--text-4); }
+.fin-rate { display: flex; align-items: center; gap: 10px; }
+.fin-rate .progress { flex: 1; height: 6px; }
+.fin-rate span { width: 42px; text-align: right; font-size: 12px; color: var(--text-2); font-family: var(--font-num); }
+.finance-page .fin-budget-table tbody td { padding-top: 12px; padding-bottom: 12px; }
+
+/* ---------------- 发票管理 ---------------- */
+.fin-inv-tip { font-size: 11.5px; color: var(--text-3); }
+.fin-inv-no { font-family: var(--font-num); font-size: 12.3px; color: var(--text-2); letter-spacing: .2px; }
+.finance-page .fin-invoice-table tbody td { padding-top: 11px; padding-bottom: 11px; }
+.fin-verify { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--green); }
+.fin-verify .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); display: inline-block; }
+.fin-verify-tip { display: flex; align-items: center; gap: 10px; }
+
+/* ---------------- 右栏：个人信息 ---------------- */
+.fin-profile {
+  border-radius: var(--radius); overflow: hidden; background: #fff;
+  box-shadow: var(--shadow-card);
+}
+.fin-profile-hero {
+  position: relative; height: 92px; display: flex; align-items: center; gap: 14px;
+  padding: 0 20px; color: #fff; overflow: hidden;
+  background:
+    radial-gradient(120% 190% at 96% -20%, rgba(255, 255, 255, .38), transparent 62%),
+    linear-gradient(112deg, #2f7fe0 0%, #3f8cf2 52%, #6aa8ef 100%);
+}
+.fin-profile-hero::after {
+  content: ""; position: absolute; right: -30px; top: -46px;
+  width: 150px; height: 150px; border-radius: 50%; border: 16px solid rgba(255, 255, 255, .14);
+}
+.fin-profile-hero .avatar {
+  width: 50px; height: 50px; font-size: 16px;
+  border: 2px solid rgba(255, 255, 255, .7); box-shadow: 0 4px 12px rgba(6, 40, 90, .28);
+}
+.fin-profile-main { min-width: 0; position: relative; z-index: 1; }
+.fin-profile-name { font-size: 15.5px; font-weight: 700; letter-spacing: .5px; }
+.fin-profile-role { font-size: 12px; color: rgba(255, 255, 255, .82); margin-top: 5px; }
+.fin-profile-badge { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); color: rgba(255, 255, 255, .2); display: flex; }
+.fin-stats { display: grid; grid-template-columns: 1fr 1fr; }
+.fin-stat {
+  display: flex; align-items: center; gap: 10px; padding: 15px 14px;
+  border-bottom: 1px solid var(--line); min-width: 0;
+}
+.fin-stat:nth-child(odd) { border-right: 1px solid var(--line); }
+.fin-stat:nth-last-child(-n+2) { border-bottom: none; }
+.fin-stat-icon {
+  width: 34px; height: 34px; border-radius: 6px; flex: none;
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  background: linear-gradient(145deg, #3f8cf2, #1c4f9c);
+  box-shadow: 0 2px 6px rgba(24, 74, 150, .22);
+}
+.fin-stat-body { min-width: 0; }
+.fin-stat-value {
+  font-size: 16.5px; font-weight: 700; color: #1a57b0; font-family: var(--font-num);
+  line-height: 1.15; white-space: nowrap; letter-spacing: -.2px;
+}
+.fin-stat-value .unit { font-size: 10.5px; font-weight: 400; color: #5b82b5; margin-left: 1px; }
+.fin-stat-label { font-size: 11.5px; color: var(--text-3); margin-top: 3px; }
+
+/* ---------------- 右栏：现金流量 ---------------- */
+.fin-cash-list { padding: 2px 0; }
+.fin-cash-row {
+  display: flex; gap: 14px; padding: 16px 18px; border-bottom: 1px solid #f1f4f8;
+  cursor: pointer; transition: background .12s;
+}
+.fin-cash-row:last-child { border-bottom: none; }
+.fin-cash-row:hover { background: #f9fbff; }
+.fin-cash-icon {
+  width: 40px; height: 40px; border-radius: 7px; flex: none;
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  background: linear-gradient(145deg, #3f8cf2, #1c4f9c);
+  box-shadow: 0 2px 6px rgba(24, 74, 150, .22);
+}
+.fin-cash-main { flex: 1; min-width: 0; }
+.fin-cash-label { font-size: 12.5px; color: #2f6fc4; font-weight: 500; }
+.fin-cash-cols { display: flex; gap: 20px; margin-top: 7px; }
+.fin-cash-col { flex: 1; min-width: 0; }
+.fin-cash-val { font-size: 14px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); white-space: nowrap; }
+.fin-cash-sub { font-size: 11.5px; color: var(--text-3); margin-top: 3px; }
+
+/* ---------------- 右栏：财务提醒 ---------------- */
+.fin-risk-hero {
+  display: flex; align-items: center; gap: 12px; padding: 16px 18px 14px;
+  border-bottom: 1px dashed #eef2f7;
+}
+.fin-risk-ico {
+  width: 40px; height: 40px; border-radius: 50%; flex: none;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--red); background: #fdecee;
+}
+.fin-risk-main { flex: 1; min-width: 0; }
+.fin-risk-name { font-size: 13px; font-weight: 600; color: var(--text-1); }
+.fin-risk-desc { font-size: 11.5px; color: var(--text-3); margin-top: 4px; }
+.fin-risk-total { font-size: 20px; font-weight: 700; color: var(--primary); font-family: var(--font-num); }
+.fin-risk-groups { padding: 0 18px 12px; }
+.fin-risk-group { padding-top: 10px; }
+.fin-risk-group-head {
+  display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--text-2); font-weight: 500;
+  padding: 5px 0; cursor: pointer;
+}
+.fin-risk-group-head:hover { color: var(--primary); }
+.fin-risk-square { width: 6px; height: 6px; border-radius: 1px; background: var(--red); flex: none; }
+.fin-risk-badge {
+  margin-left: auto; min-width: 20px; height: 18px; padding: 0 6px; border-radius: 9px;
+  background: #e9f2ff; color: var(--primary); font-size: 11px; font-weight: 600;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.fin-risk-item {
+  display: flex; align-items: center; gap: 8px; padding: 6px 0 6px 13px;
+  font-size: 11.8px; color: var(--text-3); cursor: pointer;
+}
+.fin-risk-item:hover { color: var(--primary); }
+.fin-risk-item i { width: 4px; height: 4px; border-radius: 50%; background: #b9c5d6; flex: none; }
+
+/* ---------------- 右栏：处理效率 ---------------- */
+.fin-eff-list { padding: 4px 0; }
+.fin-eff-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 18px; border-bottom: 1px solid #f1f4f8;
+}
+.fin-eff-row:last-child { border-bottom: none; }
+.fin-eff-label { display: flex; align-items: center; gap: 8px; font-size: 12.3px; color: var(--text-2); }
+.fin-eff-label .icon { color: var(--text-3); }
+.fin-eff-val { font-size: 14.5px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); white-space: nowrap; }
+.fin-eff-val span { font-size: 11px; font-weight: 400; color: var(--text-3); margin-left: 3px; }
+
+/* 刷新图标动效 */
+.icon-refresh.spin .icon { animation: finSpin .6s linear; }
+@keyframes finSpin { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+
+/* ---------------- 图表卡 ---------------- */
+.finance-page .grid-2 > .card { margin-top: 0; }
+.finance-page .chart.sm { height: 208px; }

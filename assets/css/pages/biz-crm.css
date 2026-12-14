@@ -1,0 +1,154 @@
+/* ============================================================
+   中建数智平台 · 业务中台 CRM（客户中心 / 商机管道 / 报价管理）
+   ============================================================ */
+
+/* ---------------- 通用页面 ---------------- */
+.crm-page .cf-filter-card { margin-bottom: 14px; }
+.crm-page .cf-filter-card .filter-bar { padding: 12px 16px; }
+.crm-page .cf-stats { margin-bottom: 14px; }
+.crm-page .page-head { margin-bottom: 14px; }
+.crm-page #crmTable > .card { overflow: hidden; }
+.crm-cust-name { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.crm-link { color: var(--text-1); cursor: pointer; font-weight: 500; }
+.crm-link:hover { color: var(--primary); }
+.crm-cust-table tbody tr { cursor: pointer; }
+.crm-cust-table tbody tr:hover { background: #f7faff; }
+
+/* ---------------- 客户 360 ---------------- */
+.crm-health { margin-top: 14px; padding: 12px 14px; background: #f7fafd; border: 1px solid #eef3f9; border-radius: 5px; }
+.crm-health .progress { margin-top: 9px; }
+.crm-360 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.crm-360-cell { border: 1px solid var(--line); border-radius: 5px; padding: 12px 14px; background: #fbfdff; }
+.crm-360-label { font-size: 11.5px; color: var(--text-3); }
+.crm-360-value { font-size: 19px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); margin-top: 4px; }
+.crm-360-sub { font-size: 11px; color: var(--text-3); margin-top: 3px; }
+.crm-related .cf-card { margin-bottom: 12px; }
+.crm-related-row { cursor: pointer; }
+.crm-related-row:hover td { background: #f7faff; }
+
+/* ---------------- 共享流程视图 ---------------- */
+.cf-flow-tab { padding: 2px 2px 6px; }
+.cf-flow-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.cf-flow-head b { font-size: 14px; color: var(--text-1); }
+.cf-flow-meta { font-size: 11.5px; color: var(--text-3); margin-top: 6px; padding-bottom: 10px; border-bottom: 1px dashed var(--line); }
+.flow-nodes { margin-top: 14px; }
+.flow-node { display: flex; gap: 10px; padding-bottom: 14px; position: relative; }
+.flow-node::before { content: ""; position: absolute; left: 10px; top: 22px; bottom: 0; width: 1px; background: var(--line-strong); }
+.flow-node:last-child::before { display: none; }
+.flow-node-dot {
+  width: 21px; height: 21px; border-radius: 50%; flex: none; display: flex; align-items: center; justify-content: center;
+  background: #f1f4f9; color: var(--text-3); border: 1px solid var(--line-strong); margin-top: 1px;
+}
+.flow-node.done .flow-node-dot { background: #e8f8f0; border-color: #bfe9d4; color: #14975d; }
+.flow-node.pending .flow-node-dot { background: #eaf2fd; border-color: #b9d3f5; color: var(--primary); box-shadow: 0 0 0 3px rgba(31, 111, 214, .08); }
+.flow-node-main { flex: 1; min-width: 0; }
+.flow-node-title { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--text-1); }
+.flow-node-mode { font-size: 11px; font-weight: 400; color: var(--text-3); background: #f2f5f9; border-radius: 3px; padding: 1px 5px; }
+.flow-task { display: flex; align-items: center; gap: 8px; margin-top: 7px; font-size: 12px; color: var(--text-2); flex-wrap: wrap; }
+.flow-task-user { display: inline-flex; align-items: center; gap: 5px; }
+.flow-task-user .avatar { width: 22px; height: 22px; font-size: 9.5px; }
+.flow-opinion { color: var(--text-3); font-size: 11.5px; max-width: 250px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.flow-task-btns { margin-left: auto; display: flex; align-items: center; gap: 5px; }
+.cf-flow-empty .empty-state { padding: 22px 10px; }
+
+/* ---------------- 商机管道 ---------------- */
+.opp-page .opp-toolbar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.opp-page .opp-stats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-bottom: 14px; }
+.opp-stat { background: #fff; border-radius: 5px; box-shadow: var(--shadow-card); padding: 13px 16px; border-left: 3px solid var(--primary); }
+.opp-stat-label { font-size: 12px; color: var(--text-3); }
+.opp-stat-value { font-size: 21px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); margin-top: 5px; }
+.opp-stat-value .unit { font-size: 11px; color: var(--text-3); font-weight: 400; margin-left: 2px; }
+.opp-board { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px; align-items: flex-start; }
+.opp-col { flex: 1 1 0; min-width: 168px; background: #f7f9fc; border: 1px solid var(--line); border-radius: 5px; }
+.opp-col-head { display: flex; align-items: center; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 12.5px; font-weight: 600; color: var(--text-1); }
+.opp-col-head .badge-num { margin-left: auto; min-width: 20px; height: 18px; border-radius: 9px; background: #e7eef8; color: #3d6fa8; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; padding: 0 6px; font-family: var(--font-num); }
+.opp-col-head .col-amount { font-size: 10.5px; color: var(--text-3); font-family: var(--font-num); font-weight: 400; }
+.opp-col-body { padding: 8px; min-height: 220px; display: flex; flex-direction: column; gap: 8px; }
+.opp-col.drag-over { background: #eef5ff; border-color: #a9c9f1; }
+.opp-card { background: #fff; border: 1px solid #e8eef6; border-radius: 5px; padding: 10px 11px; cursor: pointer; transition: box-shadow .15s, border-color .15s; }
+.opp-card:hover { border-color: #bcd5f2; box-shadow: 0 3px 10px rgba(20, 60, 120, .09); }
+.opp-card.dragging { opacity: .5; }
+.opp-card-name { font-size: 12.5px; font-weight: 600; color: var(--text-1); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.opp-card-cust { font-size: 11px; color: var(--text-3); margin-top: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.opp-card-amount { font-size: 15px; font-weight: 700; color: #2b5f9e; font-family: var(--font-num); margin-top: 6px; }
+.opp-card-meta { display: flex; align-items: center; gap: 6px; margin-top: 5px; font-size: 10.5px; color: var(--text-3); }
+.opp-card-bar { height: 4px; border-radius: 2px; background: #eef2f7; margin-top: 7px; overflow: hidden; }
+.opp-card-bar i { display: block; height: 100%; border-radius: 2px; background: linear-gradient(90deg, #4f97ec, #2f7fe0); }
+.opp-card-foot { display: flex; align-items: center; gap: 5px; margin-top: 8px; }
+.opp-card-foot .btn { flex: 1; }
+.opp-empty { color: var(--text-4); font-size: 11.5px; text-align: center; padding: 24px 0; }
+.opp-view-seg { margin-left: auto; }
+.opp-list th, .opp-list td { vertical-align: middle; }
+
+/* ---------------- 报价管理 ---------------- */
+.quote-page .quote-toolbar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.quote-status-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.quote-items-table thead th { background: #f5f8fc; }
+.quote-items-table tbody td { font-size: 12.5px; }
+.quote-total-box { display: flex; justify-content: flex-end; gap: 28px; padding: 12px 16px; background: #fbfdff; border: 1px solid var(--line); border-radius: 5px; margin-top: 12px; }
+.quote-total-item { text-align: right; }
+.quote-total-item .qt-label { font-size: 11.5px; color: var(--text-3); }
+.quote-total-item .qt-value { font-size: 15px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); margin-top: 4px; }
+.quote-total-item.grand .qt-value { font-size: 20px; color: #d9454f; }
+
+/* 报价单明细编辑器 */
+.qe-wrap { margin-bottom: 14px; }
+.qe-head, .qe-row { display: grid; grid-template-columns: 1fr 1fr 70px 100px 100px 34px; gap: 8px; align-items: center; }
+.qe-head { font-size: 11.5px; color: var(--text-3); padding: 0 2px 6px; }
+.qe-row { margin-bottom: 7px; }
+.qe-row .input { height: 30px; font-size: 12.5px; }
+.qe-row .qe-amount { font-family: var(--font-num); font-size: 12.5px; color: var(--text-2); text-align: right; padding-right: 4px; }
+.qe-row .btn { width: 28px; height: 28px; padding: 0; }
+.qe-add { margin-top: 2px; }
+.qe-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 18px; margin-top: 8px; }
+.ql-editor-hint { font-size: 11px; color: var(--text-3); margin-top: -2px; margin-bottom: 10px; }
+
+/* 报价详情 / 流程 */
+.quote-detail-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.quote-detail-head .qdh-code { font-family: var(--font-num); font-size: 12px; color: var(--text-3); }
+
+/* ---------------- 响应式 ---------------- */
+@media (max-width: 1440px) {
+  .opp-col { min-width: 150px; }
+  .crm-360 { grid-template-columns: repeat(2, 1fr); }
+  .opp-page .opp-stats { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---------------- 报价管理统计卡 ---------------- */
+.quote-page .opp-stats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-bottom: 14px; }
+.quote-page .opp-stat { background: #fff; border-radius: 5px; box-shadow: var(--shadow-card); padding: 13px 16px; border-left: 3px solid var(--primary); }
+.quote-page .opp-stat-label { font-size: 12px; color: var(--text-3); }
+.quote-page .opp-stat-value { font-size: 21px; font-weight: 700; color: var(--text-1); font-family: var(--font-num); margin-top: 5px; }
+.quote-page .opp-stat-value .unit { font-size: 11px; color: var(--text-3); font-weight: 400; margin-left: 2px; }
+.quote-page .cf-filter-card { margin-bottom: 14px; }
+.quote-page .cf-filter-card .filter-bar { padding: 12px 16px; }
+.quote-page .quote-list tbody tr { cursor: pointer; }
+.quote-page .quote-list tbody tr:hover { background: #f7faff; }
+
+/* ============================================================
+   业务看板（市场看板 / 销售看板）
+   ============================================================ */
+.board-market .bd-filter-card,
+.board-sales .bd-filter-card { display: none; }
+.board-market .bd-tabs-card > .tabs-line,
+.board-sales .bd-tabs-card > .tabs-line { margin: 12px 16px; }
+.board-page .bd-tabs-card > [data-bd-body] { padding: 0 16px 6px; }
+.mk-tab-toolbar { display: flex; align-items: center; gap: 10px; padding: 4px 0 12px; flex-wrap: wrap; }
+.mk-tab-toolbar .search-box { width: 240px; }
+.mk-progress { height: 5px; background: #eef2f7; border-radius: 3px; overflow: hidden; margin-top: 7px; }
+.mk-progress i { display: block; height: 100%; background: linear-gradient(90deg, #4f97ec, #2f7fe0); border-radius: 3px; }
+.mk-progress.lg { height: 8px; }
+.mk-score { font-family: var(--font-num); font-weight: 700; color: var(--text-1); }
+.mk-score.good { color: #14975d; }
+.mk-score.warn { color: #d9860f; }
+.mk-win-bar { display: flex; align-items: center; gap: 8px; }
+.mk-win-bar .mk-progress { flex: 1; margin-top: 0; }
+.mk-table tbody tr { cursor: pointer; }
+.mk-table tbody tr:hover { background: #f7faff; }
+.mk-workload { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-bottom: 12px; }
+.mk-workload-cell { background: #f8fbff; border: 1px solid #e8f0fa; border-radius: 5px; padding: 12px 14px; }
+.mk-workload-cell .wl-label { font-size: 11.5px; color: var(--text-3); }
+.mk-workload-cell .wl-value { font-size: 20px; font-weight: 700; font-family: var(--font-num); color: var(--text-1); margin-top: 4px; }
+.mk-workload-cell .wl-sub { font-size: 11px; color: var(--text-3); margin-top: 3px; }
+.board-sales .mk-progress i { background: linear-gradient(90deg, #3ed191, #19a86e); }
+.bd-card .mk-progress i { background: linear-gradient(90deg, #4f97ec, #2f7fe0); }

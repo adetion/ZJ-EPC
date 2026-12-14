@@ -1,0 +1,60 @@
+/* ============================================================
+   中建数智平台 · 采购门户 页面样式（Biz 实时数据版）
+   ============================================================ */
+
+.pp-page .portal-stack > .card + .card,
+.pp-page .portal-stack > .pp-profile + .card { margin-top: 0; }
+
+/* ---------------- 右侧个人卡 ---------------- */
+.pp-profile { border-radius: var(--radius); overflow: hidden; background: #fff; box-shadow: var(--shadow-card); }
+.pp-profile-hero {
+  position: relative; height: 92px; display: flex; align-items: center; gap: 14px;
+  padding: 0 20px; color: #fff; overflow: hidden;
+  background:
+    radial-gradient(120% 190% at 96% -20%, rgba(255, 255, 255, .38), transparent 62%),
+    linear-gradient(112deg, #2f7fe0 0%, #3f8cf2 52%, #6aa8ef 100%);
+}
+.pp-profile-hero::after {
+  content: ""; position: absolute; right: -30px; top: -46px;
+  width: 150px; height: 150px; border-radius: 50%; border: 16px solid rgba(255, 255, 255, .14);
+}
+.pp-profile-hero .avatar { width: 50px; height: 50px; font-size: 16px; border: 2px solid rgba(255, 255, 255, .7); box-shadow: 0 4px 12px rgba(6, 40, 90, .28); }
+.pp-profile-main { min-width: 0; position: relative; z-index: 1; }
+.pp-profile-name { font-size: 15.5px; font-weight: 700; letter-spacing: .5px; }
+.pp-profile-role { font-size: 12px; color: rgba(255, 255, 255, .82); margin-top: 5px; }
+.pp-profile-badge { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); color: rgba(255, 255, 255, .2); display: flex; }
+.pp-stats { display: grid; grid-template-columns: 1fr 1fr; }
+.pp-stat { display: flex; align-items: center; gap: 10px; padding: 15px 14px; border-bottom: 1px solid var(--line); min-width: 0; }
+.pp-stat:nth-child(odd) { border-right: 1px solid var(--line); }
+.pp-stat:nth-last-child(-n+2) { border-bottom: none; }
+.pp-stat-icon {
+  width: 38px; height: 38px; border-radius: 50%; flex: none;
+  display: flex; align-items: center; justify-content: center;
+  background: #eef4fe; color: var(--primary);
+}
+.pp-stat-value { font-size: 18px; font-weight: 700; color: #1c5bb8; font-family: var(--font-num); white-space: nowrap; line-height: 1.2; }
+.pp-stat-value span { font-size: 10.5px; font-weight: 400; color: var(--text-3); margin-left: 2px; }
+.pp-stat-label { font-size: 11.5px; color: var(--text-3); margin-top: 3px; white-space: nowrap; }
+
+/* ---------------- 采购跟进看板 ---------------- */
+.pp-pipeline-tip { font-size: 11.5px; color: var(--text-3); }
+.pp-pipeline-card .card-body.flush { padding: 0; }
+.pp-kanban { padding: 12px 16px 14px; gap: 10px; }
+.pp-kanban .kb-col { flex: 1; min-width: 0; width: auto; }
+.pp-kanban .kb-head { height: 40px; }
+.pp-kanban .kb-body { min-height: 196px; padding: 6px; }
+.pp-kanban .kb-card { padding: 8px; }
+.pp-kanban .kb-name { font-size: 11.5px; }
+.pp-kanban .kb-meta { font-size: 10.5px; }
+.pp-kb-empty { padding: 24px 4px; text-align: center; font-size: 11.5px; color: var(--text-3); }
+
+/* ---------------- 常用功能 / 供应商 ---------------- */
+.pp-quick .quick-item { padding: 10px 2px; }
+.pp-quick .qi-icon { width: 36px; height: 36px; }
+.pp-sup-table tbody td { padding-top: 10px; padding-bottom: 10px; }
+.pp-sup-table .sup-top { font-size: 9.5px; height: 15px; padding: 0 4px; }
+.pp-page #ppApprovalBody .data-table tbody tr { cursor: pointer; }
+
+/* 刷新图标动效 */
+.icon-refresh.spin .icon { animation: ppSpin .6s linear; }
+@keyframes ppSpin { from { transform: rotate(0); } to { transform: rotate(360deg); } }
