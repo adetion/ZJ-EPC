@@ -164,4 +164,4 @@ index.html
 
 ## 六、版权声明
 
-本项目为**技术演示与学习用途**的界面仿制实现，UI 布局参考泛微 e-cology 数字化运营平台演示环境，全部代码与文案已重写并品牌化为「中建数智平台」。ECharts 遵循 Apache-2.0 License，Lucide 图标遵循 ISC License。
+本项目为**技术演示与学习用途**的界面仿制实现，UI 布局参考泛微 e-cology 数字化运营平台演示环境，全部代码均为原创。ECharts 遵循 Apache-2.0 License，Lucide 图标遵循 ISC License。
