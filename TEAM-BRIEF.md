@@ -1,6 +1,6 @@
 # 中建数智平台 · 团队开发契约（TEAM-BRIEF）
 
-> 本项目是对泛微 e-cology「全程数字化运营平台」演示系统（`https://enterprise.e-cology.com.cn/wui/index.html?#/main?_key=5wywwo`，登录后为「数字化运营平台」）的**全量仿制**，品牌替换为 **中建数智平台**（CSCEC Digital Intelligence Platform）。
+> 本项目是对泛微 e-cology「全程数字化运营平台」演示系统的**全量仿制**， **中建数智平台**（CSCEC Digital Intelligence Platform）。
 > 目标：像素级还原布局 + 完整业务模块 + 可交互的流程/表单/门户/建模/报表引擎，形成可演示的完整系统。
 
 ## 0. 必读资料（按顺序）
